@@ -93,6 +93,20 @@ This repository assumes an integration ladder:
 
 See [docs/ehr-integration-playbook.md](docs/ehr-integration-playbook.md).
 
+### open.epic MCP documentation lookup
+
+The playbook also covers Epic's **open.epic MCP server**
+(`https://mcp.open.epic.com`, Streamable HTTP) for looking up Epic API
+specifications and integration guidance while planning a skill's EHR
+integration. It is **documentation only — not patient data**: Epic states
+the server is not designated for PHI, and patient data never flows through
+it. See the "open.epic MCP" section in
+[docs/ehr-integration-playbook.md](docs/ehr-integration-playbook.md) for
+what the server is/isn't, its live tools (`search_documents`,
+`get_document`), the no-PHI rule, and AI-client setup, and
+[`epic-mcp.mcp.json.example`](epic-mcp.mcp.json.example) for an example MCP
+client config.
+
 ## Recommended implementation stack
 
 - **Frontend:** Next.js or lightweight React dashboard
